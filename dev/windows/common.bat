@@ -9,6 +9,7 @@ set SCRIPT_DIR=%~dp0
 for %%i in ("%SCRIPT_DIR%\..\..") do set "PROJECT_ROOT=%%~fi"
 set DEPS_DIR=%SCRIPT_DIR%deps
 set BUILD_DIR=%PROJECT_ROOT%\build
+set EXTERNAL_DIR=%PROJECT_ROOT%\external
 set EXE_NAME=Jellyfin Desktop.exe
 
 REM === Find Visual Studio ===
